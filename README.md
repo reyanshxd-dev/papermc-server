@@ -1,1 +1,50 @@
-# papermc-server
+🚀 Minecraft Server Setup
+
+Provided by GamerzYTMC
+
+Welcome! This repository contains commands and files to help you set up your own Minecraft server.
+
+📥 Commands
+1. Download PaperMC 1.21+ Server
+
+Copy and paste this command into CMD:
+
+cmd
+curl -o paper.jar "https://fill-data.papermc.io/v1/objects/2279e4e07120679c8847eee24565b37494b8189b7fd9f33767a3757f2f041364/paper-26.3-273.jar"
+
+2. Download Java
+cmd
+java -version
+
+
+
+3. Start Your Minecraft Server (FULL COMMAND)
+
+Copy and paste:
+
+cmd
+java -Xms2G -Xmx16G -jar paper.jar --nogui
+
+
+This starts your PaperMC server with:
+
+Minimum RAM: 2GB
+Maximum RAM: 16GB
+GUI: Disabled
+⚙️ Requirements
+Java (compatible with your Minecraft version)
+Windows / Linux
+At least 4GB RAM recommended
+Internet connection
+📌 Important
+Download the PaperMC server file.
+Make sure Java is installed.
+Run the commands in your server folder.
+Accept the Minecraft EULA before starting the server again. However its already true.
+⭐ Credits
+
+Provided by GamerzYTMC
+
+Made with ❤️ for the Minecraft community.
+
+If you find this useful, don't forget to ⭐ star this repository!
