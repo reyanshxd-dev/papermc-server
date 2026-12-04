@@ -20,12 +20,13 @@ Copy and paste this command into CMD:
 ``java -version && javac -version``
 
 
-5. Start Your Minecraft Server (FULL COMMAND)
+4. Start Your Minecraft Server (FULL COMMAND)
 
 Copy and paste:
 
 ``java -Xms2G -Xmx16G -jar paper.jar --nogui``
 
+Official Video: Coming soon!
 
 This starts your PaperMC server with:
 
