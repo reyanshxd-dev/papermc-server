@@ -24,7 +24,7 @@ Copy and paste this command into CMD:
 
 Copy and paste:
 
-``java -Xms2G -Xmx16G -jar paper.jar --nogui``
+``java -Xms2G -Xmx16G -jar papermc-server/paper.jar --nogui``
 
 Official Video: Coming soon!
 
