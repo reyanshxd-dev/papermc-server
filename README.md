@@ -13,34 +13,50 @@ Copy and paste this command into CMD:
 
 2. Download Java
 
-``java -version``
+``wget -O /tmp/jdk-27.deb https://download.oracle.com/java/27/latest/jdk-27_linux-x64_bin.deb && sudo apt install -y /tmp/jdk-27.deb``
+
+3. Verify your instalatiom
+
+``java -version && javac -version``
 
 
-
-4. Start Your Minecraft Server (FULL COMMAND)
+5. Start Your Minecraft Server (FULL COMMAND)
 
 Copy and paste:
 
-cmd
-java -Xms2G -Xmx16G -jar paper.jar --nogui
+``java -Xms2G -Xmx16G -jar paper.jar --nogui``
 
 
 This starts your PaperMC server with:
 
 Minimum RAM: 2GB
+
 Maximum RAM: 16GB
+
 GUI: Disabled
+
 ⚙️ Requirements
+
 Java (compatible with your Minecraft version)
+
 Windows / Linux
+
 At least 4GB RAM recommended
+
 Internet connection
+
 📌 Important
+
 Download the PaperMC server file.
+
 Make sure Java is installed.
+
 Run the commands in your server folder.
+
 Accept the Minecraft EULA before starting the server again. However its already true.
+
 ⭐ Credits
+
 
 Provided by GamerzYTMC
 
