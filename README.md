@@ -8,7 +8,7 @@ Welcome! This repository contains commands and files to help you set up your own
 
 1. Clone Repository
 
-``gh repo clone https://github.com/reyanshxd-dev/papermc-server && cd papermc-server``
+``gh repo clone https://github.com/reyanshxd-dev/papermc-server/tree/main && cd papermc-server``
 
 3. Download PaperMC 1.21+ Server and essentials
 
