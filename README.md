@@ -5,20 +5,19 @@ Provided by GamerzYTMC
 Welcome! This repository contains commands and files to help you set up your own Minecraft server.
 
 📥 Commands
-1. Download PaperMC 1.21+ Server
+1. Download PaperMC 1.21+ Server and essentials
 
 Copy and paste this command into CMD:
 
-cmd
-curl -o paper.jar "https://fill-data.papermc.io/v1/objects/2279e4e07120679c8847eee24565b37494b8189b7fd9f33767a3757f2f041364/paper-26.3-273.jar"
+``sudo apt update -y && sudo apt upgrade -y && curl -o paper.jar "https://fill-data.papermc.io/v1/objects/2279e4e07120679c8847eee24565b37494b8189b7fd9f33767a3757f2f041364/paper-26.3-273.jar"``
 
 2. Download Java
-cmd
-java -version
+
+``java -version``
 
 
 
-3. Start Your Minecraft Server (FULL COMMAND)
+4. Start Your Minecraft Server (FULL COMMAND)
 
 Copy and paste:
 
